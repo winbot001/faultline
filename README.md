@@ -20,7 +20,7 @@
 
 ## 版本与致谢
 
-这里是 18.3.2 的网页运行版本。按 1、2、3、4 依次选择 K-12、M-80、AK-12 和 HK MP7。旧配装若指向已移除的手枪，会改用 K-12 并保留其余武器的涂装。四把枪各自调整了持枪倾角，激光器与枪身保持平行。行动中按 L，独立摄影棚按 I，可切换激光指示。武器、角色与场景使用 Blender 和 Three.js 制作。[Three.js 使用 MIT 许可证](THREE-LICENSE.txt)。
+这里是 18.3.3 的网页运行版本。按 1、2、3、4 依次选择 K-12、M-80、AK-12 和 HK MP7。旧配装若指向已移除的手枪，会改用 K-12 并保留其余武器的涂装。四把枪恢复透视机位。侧挂激光与枪管平行，腰射时光束沿机匣或护木上的一条长边延伸。行动中按 L，独立摄影棚按 I，可切换激光指示。武器、角色与场景使用 Blender 和 Three.js 制作。[Three.js 使用 MIT 许可证](THREE-LICENSE.txt)。
 
 部分枪声和脚步由 [CC0 素材](https://creativecommons.org/publicdomain/zero/1.0/) 剪辑混音，感谢 hamsunqiu 整理的 [Modern Military Weapons Sound Pack](https://hamsunqiu.itch.io/modern-military-weapons-sound-pack-38-wav-cc0) 以及 Kenney 的 [Impact Sounds](https://kenney.nl/assets/impact-sounds)。
 
