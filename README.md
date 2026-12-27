@@ -6,21 +6,21 @@
 
 ## 开始游玩
 
-使用开启硬件加速的桌面版 Chrome 或 Edge，准备好鼠标和键盘。首次进入需下载约 38 MB 游戏资源。选好武器，点击 **开始行动**。想先看一局，可以点 **观摩生存**。
+使用开启硬件加速的桌面版 Chrome 或 Edge，准备好鼠标和键盘。首次进入需下载约 36 MB 游戏资源。选好武器，点击 **开始行动**。想先看一局，可以点 **观摩生存**。
 
 | 操作 | 键位 |
 | --- | --- |
 | 移动、冲刺、蹲伏 | WASD、Shift、C |
 | 跳跃、翻越或攀爬 | 空格，靠近边沿时按住 W 再按空格 |
 | 射击、瞄准、换弹 | 鼠标左键、按住右键、R |
-| 切换武器、检视、变形 | 1–5、F、Q |
+| 切换武器、检视、变形 | 1–4、F、Q |
 | 围攻生存的震荡脉冲 | E |
 
 独立摄影棚使用 C 换肤、N 播放慢镜特效演示。点击 **带入行动** 即可返回大厅。配装、成绩和仓库存放在当前浏览器中。
 
 ## 版本与致谢
 
-这里是 18.3.1 的网页运行版本。五把武器共用侧挂激光校准，保留原始模型与透视。行动中按 L，独立摄影棚按 I，可切换激光指示。武器、角色与场景使用 Blender 和 Three.js 制作。[Three.js 使用 MIT 许可证](THREE-LICENSE.txt)。
+这里是 18.3.2 的网页运行版本。按 1、2、3、4 依次选择 K-12、M-80、AK-12 和 HK MP7。旧配装若指向已移除的手枪，会改用 K-12 并保留其余武器的涂装。四把枪各自调整了持枪倾角，激光器与枪身保持平行。行动中按 L，独立摄影棚按 I，可切换激光指示。武器、角色与场景使用 Blender 和 Three.js 制作。[Three.js 使用 MIT 许可证](THREE-LICENSE.txt)。
 
 部分枪声和脚步由 [CC0 素材](https://creativecommons.org/publicdomain/zero/1.0/) 剪辑混音，感谢 hamsunqiu 整理的 [Modern Military Weapons Sound Pack](https://hamsunqiu.itch.io/modern-military-weapons-sound-pack-38-wav-cc0) 以及 Kenney 的 [Impact Sounds](https://kenney.nl/assets/impact-sounds)。
 
