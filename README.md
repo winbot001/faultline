@@ -20,7 +20,7 @@
 
 ## 版本与致谢
 
-这里是 18.3.0 的网页运行版本。武器、角色与场景使用 Blender 和 Three.js 制作。[Three.js 使用 MIT 许可证](THREE-LICENSE.txt)。
+这里是 18.3.1 的网页运行版本。五把武器共用侧挂激光校准，保留原始模型与透视。行动中按 L，独立摄影棚按 I，可切换激光指示。武器、角色与场景使用 Blender 和 Three.js 制作。[Three.js 使用 MIT 许可证](THREE-LICENSE.txt)。
 
 部分枪声和脚步由 [CC0 素材](https://creativecommons.org/publicdomain/zero/1.0/) 剪辑混音，感谢 hamsunqiu 整理的 [Modern Military Weapons Sound Pack](https://hamsunqiu.itch.io/modern-military-weapons-sound-pack-38-wav-cc0) 以及 Kenney 的 [Impact Sounds](https://kenney.nl/assets/impact-sounds)。
 
